@@ -1,26 +1,47 @@
 .projects {
-    display: flex;
-    flex-direction: column;
-    color: wheat;
-    justify-content: center;
-    margin: 20px 0;
-    margin-bottom: 70px;
-    align-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 60px 0;
+  color: #f4f4f4; /* softer than pure white */
+  text-align: center;
 }
-  .projects > h1 {
-    padding-bottom: 15px;
-  }
-  
-  .projects > p {
-    padding-bottom: 20px;
-  }
-  
-  .projects_ {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    flex-direction: row; /* Change flex direction for mobile */
-    margin-top: 20px;
-     /* Adjust margin for better spacing */
-  }
-  
+
+.projects > h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff; /* crisp white for titles */
+  margin-bottom: 15px;
+  border-bottom: 2px solid #00bcd4; /* professional accent color */
+  padding-bottom: 10px;
+}
+
+.projects > p {
+  max-width: 700px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #dcdcdc; /* subtle gray for readability */
+  margin-bottom: 30px;
+}
+
+.projects_ {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px; /* clean spacing between cards */
+  margin-top: 20px;
+}
+
+.projects_ > div {
+  background: #1e1e1e; /* card-like feel */
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projects_ > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}

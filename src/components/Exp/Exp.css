@@ -1,29 +1,97 @@
-.exp{
+.exp {
     display: flex;
     flex-direction: column;
-    color: wheat;
-    justify-content: center;
-    margin-top: 20px ;
-    margin-bottom: 70px;
     align-items: center;
-}
-
-.exp_info{
+    justify-content: center;
+    margin: 80px 0;
+    color: #f4f4f4; /* softer than wheat */
+    text-align: center;
+  }
+  
+  .exp > h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    border-bottom: 2px solid #00bcd4; /* accent underline */
+    padding-bottom: 10px;
+  }
+  
+  .exp > p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    line-height: 1.6;
+    color: #dcdcdc;
+    margin-bottom: 40px;
+  }
+  
+  .exp_info {
     background: url("https://img.freepik.com/free-photo/abstract-space-wallpaper-background-dark-smoke-design_53876-128279.jpg");
     background-position: center;
-    background-size:cover;
-    
-    box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.9);
+    background-size: cover;
+    border-radius: 12px;
+    padding: 50px 20px;
+    width: 90%;
+    max-width: 1200px;
+    box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.85); /* slightly lighter overlay */
     display: flex;
     flex-wrap: wrap;
     justify-content: space-evenly;
-    align-items: center;
-}
-
-.ad{
-    padding-top: 30px;
+    align-items: flex-start;
+    gap: 40px;
+  }
+  
+  .ad {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 50px;
-}
+    gap: 40px;
+    padding-top: 20px;
+  }
+  
+  .ad > div {
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    min-height: 180px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .ad > div:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+  
+  .ad h3 {
+    font-size: 1.2rem;
+    color: #00bcd4;
+    margin-bottom: 10px;
+  }
+  
+  .ad p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #dcdcdc;
+  }
+  
+  /* Mobile view */
+  @media (max-width: 768px) {
+    .exp_info {
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 15px;
+    }
+  
+    .ad {
+      gap: 25px;
+    }
+  
+    .ad > div {
+      width: 90%;
+      text-align: center;
+    }
+  }
+  

@@ -17,7 +17,7 @@
 }
 
 .header_left > h1 > span {
-  color: orangered;
+  color: rgb(0, 255, 89);
 }
 
 .header_left > h1 {
@@ -45,7 +45,7 @@
 
 .header_right > a > h4:hover {
   transform: scale(1.09);
-  background-color: orangered;
+  background-color: rgb(0, 255, 89);
   color: white;
   padding: 5px 20px;
   border-radius: 2px;
@@ -55,7 +55,7 @@
   cursor: pointer;
 }
 .active-link {
-    color: orangered;
+    color: rgb(0, 255, 89);
 
 }
 @media (max-width: 576px) {

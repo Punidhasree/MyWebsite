@@ -15,29 +15,29 @@ const Skill = () => {
             <div className='skill_text'>
                 <h2>SKILLSET</h2>
                 <div className='skill_skillset'>
-  <h5>React</h5>
+  <h5>Amazon Web Services</h5>
+  <div className='skill_slider skill_slider1'>
+    <LinearProgress variant="determinate" value={75} />
+  </div>
+</div>
+
+
+<div className='skill_skillset'>
+  <h5>Python</h5>
+  <div className='skill_slider skill_slider1'>
+    <LinearProgress variant="determinate" value={70} />
+  </div>
+</div>
+
+<div className='skill_skillset'>
+  <h5>HTML, CSS</h5>
   <div className='skill_slider skill_slider1'>
     <LinearProgress variant="determinate" value={60} />
   </div>
 </div>
 
-
 <div className='skill_skillset'>
-  <h5>Python,Java</h5>
-  <div className='skill_slider skill_slider1'>
-    <LinearProgress variant="determinate" value={70} />
-  </div>
-</div>
-
-<div className='skill_skillset'>
-  <h5>C++,  C,  R</h5>
-  <div className='skill_slider skill_slider1'>
-    <LinearProgress variant="determinate" value={70} />
-  </div>
-</div>
-
-<div className='skill_skillset'>
-  <h5>DSA (in C)</h5>
+  <h5>PowerBI</h5>
   <div className='skill_slider skill_slider1'>
     <LinearProgress variant="determinate" value={65} />
   </div>
@@ -45,21 +45,35 @@ const Skill = () => {
 
 
 <div className='skill_skillset'>
-  <h5>MongoDB</h5>
+  <h5>Git , GitHub actions , Linux</h5>
   <div className='skill_slider skill_slider1'>
     <LinearProgress variant="determinate" value={70} />
   </div>
 </div>
 
 <div className='skill_skillset'>
-  <h5>Arduino,Micro-Controllers,R</h5>
+  <h5>Networking</h5>
   <div className='skill_slider skill_slider1'>
-    <LinearProgress variant="determinate" value={45} />
+    <LinearProgress variant="determinate" value={65} />
   </div>
 </div>
 
 <div className='skill_skillset'>
-  <h5>Solidworks (Basic)</h5>
+  <h5>SQL</h5>
+  <div className='skill_slider skill_slider1'>
+    <LinearProgress variant="determinate" value={70} />
+  </div>
+</div>
+
+<div className='skill_skillset'>
+  <h5>Machine Learning</h5>
+  <div className='skill_slider skill_slider1'>
+    <LinearProgress variant="determinate" value={60} />
+  </div>
+</div>
+
+<div className='skill_skillset'>
+  <h5>React</h5>
   <div className='skill_slider skill_slider1'>
     <LinearProgress variant="determinate" value={30} />
   </div>
